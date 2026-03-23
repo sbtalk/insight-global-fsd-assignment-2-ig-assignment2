@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: product-service
+
+  datasource:
+    url: jdbc:mariadb://localhost:3307/training
+    username: root
+    password: root
+
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+
+server:
+  port: 8081
